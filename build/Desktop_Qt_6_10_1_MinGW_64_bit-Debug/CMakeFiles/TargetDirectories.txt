@@ -1,0 +1,3 @@
+C:/QtProjects/IUPExample/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/IUPExample.dir
+C:/QtProjects/IUPExample/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/QtProjects/IUPExample/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
